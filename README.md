@@ -1,4 +1,7 @@
 # Weekly
-The weekly journal of the old ones
+The weekly journal of the_old_ones
 
-本仓库内容采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 许可。
+This repository use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) permission. 
+
+## Other things
+Oh, ladies and gentleman, if you're looking my weekly, well, can comment on this, let me know who you're. 
