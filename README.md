@@ -1,6 +1,6 @@
 # Weekly
-The weekly journal of the_old_ones
-
+The weekly journal of the_old_ones.
+Cloud: https://onedrive.live.com/
 This repository use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) permission. 
 
 ## Other things
